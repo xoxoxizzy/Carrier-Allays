@@ -61,10 +61,10 @@ repositories {
 val mockitoAgent = configurations.create("mockitoAgent")
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:26.3.build.248-stable")
+    compileOnly("io.papermc.paper:paper-api:26.4.build.58-alpha")
 
     // Code quality and unit testing. Not required for code functionality.
-    testImplementation("io.papermc.paper:paper-api:26.3.build.248-stable")
+    testImplementation("io.papermc.paper:paper-api:26.4.build.58-alpha")
     testImplementation("org.junit.jupiter:junit-jupiter:6.1.3")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher:6.1.3")
 
@@ -89,7 +89,7 @@ tasks.test {
 }
 
 tasks.runServer {
-    minecraftVersion("26.3")
+    minecraftVersion("26.4")
 
     javaLauncher.set(
         javaToolchains.launcherFor {
@@ -112,7 +112,7 @@ testing {
 
             dependencies {
                 implementation(sourceSets.main.get().output)
-                implementation("io.papermc.paper:paper-api:26.3.build.248-stable")
+                implementation("io.papermc.paper:paper-api:26.4.build.58-alpha")
             }
 
             targets {
